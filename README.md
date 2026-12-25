@@ -5,24 +5,29 @@ Dubai, UAE · [Portfolio](https://harshan.dev) · [LinkedIn](https://www.linkedi
 
 I’ve spent **16+ years** building web applications, e-commerce platforms and tools that cut down on manual work. As Head of Web Development at Digibrush and Web Development Lead at Surge Global, I stayed close to the code while guiding architecture and mentoring developers.
 
-## AI projects
+## Featured work
 
-**[iFYNX AI Studio](https://github.com/sumithharshan/iFYNX_AI_Studio)**<br>
-I built a workspace where I can give different AI models the same task, review the plan before the agents start and inspect what each agent passes to the next. It supports seven model providers.
+### [iFYNX AI Studio](https://github.com/sumithharshan/iFYNX_AI_Studio)
 
-[Model routing](https://github.com/sumithharshan/iFYNX_AI_Studio/blob/main/lib/orchestrator.ts) · [Agent handoff tests](https://github.com/sumithharshan/iFYNX_AI_Studio/blob/main/test/planning-flow.test.ts) · [Credential handling tests](https://github.com/sumithharshan/iFYNX_AI_Studio/blob/main/test/credential-boundary.test.ts)
+I built iFYNX to compare how different models handle the same brief. I can review the plan before the agents start, then inspect what each one passes to the next. The studio supports seven model providers.
 
-**Personal AI Agent**<br>
-I built a Python tool that delegates subtasks to specialist agents running on OpenAI, Gemini or local Qwen models via Ollama. A T3 Code integration shows which agents are running and which tasks are waiting on others.
+[![Studio CI](https://github.com/sumithharshan/iFYNX_AI_Studio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sumithharshan/iFYNX_AI_Studio/actions/workflows/ci.yml) [![Studio line coverage](https://raw.githubusercontent.com/sumithharshan/iFYNX_AI_Studio/main/docs/coverage.svg)](https://github.com/sumithharshan/iFYNX_AI_Studio#run-the-checks)
 
-**[Mini Buddy](https://github.com/sumithharshan/iFYNX-AI-ROBOT)**<br>
-A desktop companion that pairs animated expressions with replies from Qwen3 running locally.
+[Model routing](https://github.com/sumithharshan/iFYNX_AI_Studio/blob/main/lib/orchestrator.ts) · [Approval and retry tests](https://github.com/sumithharshan/iFYNX_AI_Studio/blob/main/test/workflow-execution.test.ts) · [Credential handling tests](https://github.com/sumithharshan/iFYNX_AI_Studio/blob/main/test/credential-boundary.test.ts)
 
-## Full-stack projects
+| More repositories | What I built |
+| --- | --- |
+| [Property Board](https://github.com/sumithharshan/property-board) | Property listings with a Next.js form, an Express API and PostgreSQL. |
+| [Mini Buddy](https://github.com/sumithharshan/iFYNX-AI-ROBOT) | A desktop companion with animated expressions and local Qwen3 chat. |
+| [NVIDIA AI Studio](https://github.com/sumithharshan/NVIDIA-Multimodal-AI-Studio) | A Next.js workspace for image analysis, translation and speech using NVIDIA NIM models. |
+| [Arabic Virtual Keyboard](https://github.com/sumithharshan/Wordpress-Arabic-Virtual-Keyboard) | A WordPress plugin for typing Arabic on screen. [Clipboard accessibility update](https://github.com/sumithharshan/Wordpress-Arabic-Virtual-Keyboard/pull/1) |
+| [WooCommerce](https://github.com/sumithharshan/WooCommerce) | PHP examples for managing products through the WooCommerce REST API. |
 
-- **Event registration and sales automation** — My QR registration system reduced manual check-in work by **80%** at a launch event. At IPS Dubai 2026, the same platform captured **795 leads in three days** and automatically assigned them to sales reps through a custom KPI portal.
-- **Drexvolt Labs** — I built a website testing platform that pinpoints functional and accessibility issues on annotated screenshots. It combines Playwright and axe-core checks with self-hosted analytics and AI content generation.
-- **[Property Board](https://github.com/sumithharshan/property-board)** — A Next.js and TypeScript app for creating property listings, with inline form validation, an Express API and PostgreSQL storage.
+## Engineering in practice
+
+- **Sales automation** — My QR registration system reduced manual check-in work by **80%** at a launch event. At IPS Dubai 2026, the same platform captured **795 leads in three days** and automatically assigned them to sales reps.
+- **Drexvolt Labs** — I combined Playwright and axe-core checks with annotated screenshots, self-hosted analytics and AI content generation.
+- **Personal AI Agent** — My Python tool delegates tasks to specialist agents using OpenAI, Gemini or local Qwen models via Ollama. I connected it to T3 Code to track progress and dependencies.
 
 ## Tech stack
 
